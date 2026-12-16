@@ -25,25 +25,26 @@ The goal was to go beyond simply identifying the players with the most goals and
 **Market Value Dashboard:**  
 [View Market Value Dashboard](https://public.tableau.com/app/profile/aditi.patel2631/viz/LaLiga202627MarketValue/Dashboard3)
 
-## Dashboards 
 
-### Position-wise Performance
-![Position-wise Performance](images/position-wise-performance.webp)
+## Visualizations
 
-### Top 10 Goal Scorers
-![Top 10 Goal Scorers](images/top-10-goal-scorers.png)
+### 1. Market Value vs Performance
+![Market Value vs Performance](<market value vs performance.png>)
 
-### Top Attacking Contributors per 90
-![Top Attacking Contributors per 90](images/top-attacking-contributors-per-90.webp)
+### 2. Position-wise Performance
+![Position-wise Performance](<position wise performance .png>)
 
-### Market Value vs Performance
-![Market Value vs Performance](images/market-value-vs-performance.webp)
+### 3. Top 10 Goal Scorers
+![Top 10 Goal Scorers](<top 10 goal scorers.png>)
 
-### Value for Money
-![Value for Money](images/value-for-money.webp)
+### 4. Top 10 Market Values
+![Top 10 Market Values](<top 10 market values.png>)
 
-### Top 10 Market Values
-![Top 10 Market Values](images/top-10-market-values.webp)
+### 5. Top Attacking Contributors per 90
+![Top Attacking Contributors per 90](<top attacking contributors per 90.png>)
+
+### 6. Value for Money
+![Value for Money](<value for money.png>)
 
 ## Questions This Project Answers
 
